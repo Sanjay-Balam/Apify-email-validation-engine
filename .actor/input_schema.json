@@ -1,0 +1,65 @@
+{
+  "title": "Email Validation & Enrichment Engine Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "emails": {
+      "title": "Email Addresses",
+      "type": "array",
+      "description": "List of email addresses to validate and enrich",
+      "editor": "stringList",
+      "example": [
+        "john.doe@example.com",
+        "jane.smith@company.com",
+        "info@business.com"
+      ],
+      "prefill": ["test@example.com"]
+    },
+    "validateSyntax": {
+      "title": "Validate Email Syntax",
+      "type": "boolean",
+      "description": "Check if email format is valid",
+      "default": true
+    },
+    "checkDomain": {
+      "title": "Check Domain Exists",
+      "type": "boolean",
+      "description": "Verify the domain exists and has valid MX records",
+      "default": true
+    },
+    "checkMailbox": {
+      "title": "Verify Mailbox Exists (SMTP)",
+      "type": "boolean",
+      "description": "Connect to mail server to verify mailbox exists (may be rate-limited)",
+      "default": false
+    },
+    "detectDisposable": {
+      "title": "Detect Disposable Emails",
+      "type": "boolean",
+      "description": "Identify temporary/disposable email addresses",
+      "default": true
+    },
+    "detectRoleAccount": {
+      "title": "Detect Role Accounts",
+      "type": "boolean",
+      "description": "Identify generic/role-based emails (info@, support@, etc.)",
+      "default": true
+    },
+    "enrichData": {
+      "title": "Enrich with Person/Company Data",
+      "type": "boolean",
+      "description": "Extract additional information about the email owner (basic enrichment)",
+      "default": false
+    },
+    "timeout": {
+      "title": "Timeout per Email (seconds)",
+      "type": "integer",
+      "description": "Maximum time to spend validating each email",
+      "default": 10,
+      "minimum": 5,
+      "maximum": 60
+    }
+  },
+  "required": ["emails"]
+}
+

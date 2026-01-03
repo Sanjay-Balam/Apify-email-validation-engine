@@ -1,0 +1,14 @@
+{
+  "actorSpecification": 1,
+  "name": "email-validation-engine",
+  "title": "Email Validation & Enrichment Engine",
+  "description": "Comprehensive email validation and enrichment - verify deliverability, detect disposable emails, and enrich with person/company data",
+  "version": "1.0",
+  "meta": {
+    "templateId": "node-typescript"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile",
+  "readme": "./README.md"
+}
+

@@ -1,0 +1,37 @@
+{
+  "name": "email-validation-engine",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Comprehensive email validation and enrichment engine - verify email deliverability, detect disposable emails, and enrich with person/company data",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "npm run build && node dist/main.js",
+    "build": "tsc",
+    "dev": "ts-node src/main.ts",
+    "test": "node dist/test.js"
+  },
+  "author": "Sanjay Balam",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "apify": "^3.1.10",
+    "crawlee": "^3.7.0",
+    "typescript": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2"
+  },
+  "keywords": [
+    "email",
+    "validation",
+    "verification",
+    "enrichment",
+    "deliverability",
+    "disposable-email",
+    "email-checker",
+    "data-enrichment",
+    "lead-validation",
+    "apify",
+    "actor"
+  ]
+}
